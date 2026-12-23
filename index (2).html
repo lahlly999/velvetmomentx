@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Merry Christmas, Lahlly 🎄</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Great+Vibes&family=Playfair+Display:ital@0;1&display=swap">
+<style>
+:root{--gold:#f6c453;--gold2:#ffe9a8;--red:#d62839;--ink:#fff8e7;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#16714d 0%,#0b4a32 38%,#052e1f 72%,#03170f 100%) fixed;color:var(--ink);font-family:'Playfair Display',Georgia,serif;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+main{position:relative;z-index:2;max-width:720px;margin:0 auto;padding:26px 18px 46px;text-align:center}
+.kick{letter-spacing:.38em;font:600 .75rem 'Cinzel',Georgia,serif;color:var(--gold2);text-transform:uppercase;opacity:.9}
+h1{font-family:'Cinzel',Georgia,serif;font-weight:800;font-size:clamp(2.9rem,16vw,6.2rem);margin:.08em 0 0;letter-spacing:.14em;padding-left:.14em;background:linear-gradient(100deg,#b8860b,#ffe9a8,#f6c453,#fff3c4,#b8860b);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;filter:drop-shadow(0 2px 14px rgba(246,196,83,.4))}
+.orn{color:var(--gold);letter-spacing:.5em;font-size:.9rem;opacity:.8}
+.tree{width:min(88vw,400px);margin:6px auto 0;display:block;filter:drop-shadow(0 0 34px rgba(246,196,83,.22))}
+.l{opacity:.9;animation:tw 1.8s ease-in-out infinite}
+.tree.fast .l{animation-duration:.45s}
+.o{transform-box:fill-box;transform-origin:center;cursor:pointer}
+.o.pop{animation:pop .5s}
+#star{cursor:pointer;transform-box:fill-box;transform-origin:center;animation:beat 2.4s ease-in-out infinite}
+.pres{cursor:pointer;transform-box:fill-box;transform-origin:bottom;transition:transform .2s}
+.pres:hover{transform:scale(1.08) rotate(-2deg)}
+.hint{font-size:.85rem;opacity:.7;margin:4px 0 0;font-style:italic}
+.card{margin:22px auto 0;padding:26px 22px 28px;border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.03));border:1px solid rgba(246,196,83,.5);box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 0 30px rgba(246,196,83,.07);backdrop-filter:blur(6px);animation:up .9s ease both}
+.card h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(2.4rem,10vw,3.5rem);margin:0 0 .35em;color:var(--gold);text-shadow:0 0 18px rgba(246,196,83,.35)}
+.card p{margin:0;font-size:clamp(1rem,3.9vw,1.16rem);line-height:1.75;font-style:italic;color:#fff4d6}
+.card p+p{margin-top:.9em}
+.card .sig{font:400 clamp(1.7rem,7vw,2.2rem)/1.3 'Great Vibes',cursive;font-style:normal;color:var(--gold)}
+.gbtn{margin:26px auto 0;display:inline-flex;gap:.55em;align-items:center;padding:17px 36px;font:800 1.15rem 'Cinzel',Georgia,serif;letter-spacing:.05em;color:#fff;border:2px solid var(--gold);border-radius:999px;background:linear-gradient(135deg,#e63946,#a4161a);box-shadow:0 10px 30px rgba(214,40,57,.45);cursor:pointer;animation:pulse 2.4s infinite;transition:transform .15s}
+.gbtn:hover{transform:translateY(-2px) scale(1.03)}.gbtn:active{transform:scale(.97)}
+.share{margin-top:30px}.share h3{font:600 .8rem 'Cinzel',Georgia,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);margin:0 0 12px;opacity:.9}
+.sr{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
+.sr a,.sr button{font:600 .92rem 'Playfair Display',Georgia,serif;color:var(--ink);text-decoration:none;padding:9px 16px;border-radius:999px;border:1px solid rgba(246,196,83,.55);background:rgba(255,255,255,.07);cursor:pointer;transition:background .2s,transform .15s}
+.sr a:hover,.sr button:hover{background:rgba(246,196,83,.22);transform:translateY(-1px)}
+footer{margin-top:34px;font-size:.88rem;opacity:.7}
+.ov{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(2,15,9,.74);backdrop-filter:blur(5px)}
+.ov[hidden]{display:none}
+.modal{position:relative;width:100%;max-width:470px;max-height:92vh;overflow:auto;padding:28px 22px 24px;border-radius:22px;background:linear-gradient(170deg,#10603d,#06301f);border:1.5px solid var(--gold);box-shadow:0 20px 60px rgba(0,0,0,.6);text-align:left;animation:up .35s ease}
+.modal h3{font:800 1.3rem 'Cinzel',Georgia,serif;margin:0 0 16px;color:var(--gold);padding-right:30px}
+.x{position:absolute;top:10px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:var(--ink);font-size:1.4rem;cursor:pointer}
+label,legend{display:block;font-size:.92rem;margin:14px 0 6px;color:var(--gold2)}
+fieldset{border:0;padding:0;margin:0}
+input[type=text],textarea,select{width:100%;padding:12px 14px;font:1rem 'Playfair Display',Georgia,serif;color:var(--ink);background:rgba(0,0,0,.28);border:1px solid rgba(246,196,83,.4);border-radius:12px;outline:0}
+select option{color:#222}
+input[type=text]:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(246,196,83,.25)}
+textarea{resize:vertical;min-height:100px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:block;margin:0;padding:11px 8px;text-align:center;font-size:.92rem;color:var(--ink);border:1px solid rgba(246,196,83,.4);border-radius:12px;background:rgba(0,0,0,.2);cursor:pointer;transition:all .15s}
+.chip input:checked+span{background:linear-gradient(135deg,#f6c453,#e0a526);color:#3a2600;font-weight:700;border-color:#fff3c4}
+.chip input:focus-visible+span{outline:2px solid #fff}
+.pan[hidden]{display:none}
+.pan .hint{margin-top:8px}
+.momo{margin:12px 0 0;padding:12px 14px;border-radius:12px;border:1px dashed var(--gold);background:rgba(246,196,83,.1);text-align:center;font-size:.92rem}.momo b{display:block;font:800 1.5rem 'Cinzel',Georgia,serif;letter-spacing:.08em;color:var(--gold);margin:4px 0}.momo button{font:600 .9rem 'Playfair Display',Georgia,serif;color:#3a2600;background:var(--gold);border:0;border-radius:999px;padding:7px 16px;cursor:pointer}.momo small{display:block;margin-top:8px;opacity:.75}
+.pv{margin:12px 0 0;padding:18px 16px;border-radius:14px;text-align:center;font-style:italic;line-height:1.6;border:1px solid var(--gold);white-space:pre-wrap;word-break:break-word}
+.pv small{display:block;margin-top:8px;font-style:normal;color:var(--gold)}
+.pv.s0{background:linear-gradient(160deg,#5a4510,#2b2006)}.pv.s1{background:linear-gradient(160deg,#16335f,#0a1a38)}.pv.s2{background:linear-gradient(160deg,#a4161a,#5c0a10)}
+.sbx{display:block;margin:12px auto 0;font-size:3.6rem;background:none;border:0;cursor:pointer;animation:beat 2.4s ease-in-out infinite}
+.sbx.on{animation:pop .6s}
+.sbt{text-align:center;font-size:.9rem;margin:4px 0 0;opacity:.85}
+.err{color:#ffb3b3;font-size:.9rem;min-height:1.2em;margin:10px 0 0}
+.sub{width:100%;margin-top:8px;padding:14px;font:800 1.05rem 'Cinzel',Georgia,serif;color:#fff;border:2px solid var(--gold);border-radius:14px;background:linear-gradient(135deg,#e63946,#a4161a);cursor:pointer}
+.done{text-align:center}.done .big{font-size:3rem;margin:0}
+.done p{line-height:1.6}.done .sr{margin-top:12px}
+.sp{position:fixed;z-index:60;pointer-events:none;font-style:normal;animation:fly .85s ease-out forwards}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:70;padding:11px 18px;border-radius:999px;background:#fff8e7;color:#3a2600;font-size:.95rem;box-shadow:0 8px 24px rgba(0,0,0,.45);max-width:90vw;text-align:center}
+@keyframes shine{to{background-position:-250% 0}}
+@keyframes tw{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes pop{40%{transform:scale(1.7)}100%{transform:scale(1)}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(246,196,83,.65),0 10px 30px rgba(214,40,57,.45)}70%,100%{box-shadow:0 0 0 20px rgba(246,196,83,0),0 10px 30px rgba(214,40,57,.45)}}
+@keyframes fly{from{transform:translate(-50%,-50%) scale(1)}to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.3);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <div class="kick">Season’s Greetings</div>
+  <h1>LAHLLY</h1>
+  <div class="orn">✦ ✦ ✦</div>
+
+  <svg class="tree" id="tree" viewBox="0 0 300 392" role="img" aria-label="A decorated Christmas tree with glowing lights and a shining star">
+    <defs>
+      <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f9e63"/><stop offset="1" stop-color="#0c5233"/></linearGradient>
+      <radialGradient id="o0" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#ff5a5f"/><stop offset="1" stop-color="#a4161a"/></radialGradient>
+      <radialGradient id="o1" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#ffd86b"/><stop offset="1" stop-color="#b8860b"/></radialGradient>
+      <radialGradient id="o2" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#6cc4ff"/><stop offset="1" stop-color="#1b5fa8"/></radialGradient>
+      <radialGradient id="o3" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#d59bff"/><stop offset="1" stop-color="#6a2c9e"/></radialGradient>
+      <filter id="gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <rect x="134" y="300" width="32" height="34" rx="3" fill="#6b3f1d"/>
+    <g fill="url(#gr)" stroke="#0f6a42" stroke-width="10" stroke-linejoin="round">
+      <polygon points="150,172 40,300 260,300"/><polygon points="150,108 72,222 228,222"/><polygon points="150,58 98,146 202,146"/>
+    </g>
+    <g fill="none" stroke="#f6c453" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="0.1 5.4" filter="url(#gl)">
+      <path d="M108 114 Q150 136 192 114"/><path d="M86 184 Q150 220 214 184"/><path d="M58 262 Q150 312 242 262"/>
+    </g>
+    <g id="lights" filter="url(#gl)"></g>
+    <g id="orns"></g>
+    <polygon id="star" fill="#ffd54a" stroke="#fff3c4" stroke-width="1.5" stroke-linejoin="round" filter="url(#gl)"/>
+    <g class="pres" aria-label="Leave a gift"><rect x="62" y="350" width="46" height="36" rx="3" fill="#d62839"/><rect x="82" y="350" width="8" height="36" fill="#f6c453"/><path d="M86 350 q-14 -14 -4 -16 q10 -2 4 16 q14 -14 4 -16 q-10 -2 -4 16" fill="#f6c453"/></g>
+    <g class="pres" aria-label="Leave a gift"><rect x="188" y="344" width="52" height="42" rx="3" fill="#f6c453"/><rect x="210" y="344" width="8" height="42" fill="#d62839"/><path d="M214 344 q-14 -14 -4 -16 q10 -2 4 16 q14 -14 4 -16 q-10 -2 -4 16" fill="#d62839"/></g>
+    <g class="pres" aria-label="Leave a gift"><rect x="122" y="360" width="40" height="26" rx="3" fill="#2a9d8f"/><rect x="138" y="360" width="8" height="26" fill="#ffe9a8"/></g>
+  </svg>
+  <p class="hint">Tap the ornaments and the star ✨ · tap a present to leave a gift</p>
+
+  <section class="card">
+    <h2>Merry Christmas! ❤️🎄</h2>
+    <p>Before anything else, I just want to wish you a very Merry Christmas</p>
+    <p>As I look back on this year, I can't help but feel grateful for all the moments, memories, laughter and experiences we've shared. It's been a wonderful journey, and having you be part of it has made the year even more special.</p>
+    <p>Whether we shared big moments or little ones, I'm truly thankful for the time, kindness and memories. I hope this Christmas brings you happiness, peace, love and countless reasons to smile.</p>
+    <p>Thank you for being part of my year. You are appreciated more than words can say.</p>
+    <p class="sig">With love,<br>Lahlly ❤️</p>
+  </section>
+
+  <button class="gbtn" id="go">🎁 Leave a Gift</button>
+
+  <section class="share">
+    <h3>Share the Joy</h3>
+    <div class="sr" id="sr"></div>
+  </section>
+  <footer>With love from Lahlly · Christmas 2026 ❤️</footer>
+</main>
+
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="modal">
+    <button class="x" id="cl" aria-label="Close">×</button>
+    <div id="fv">
+      <h3 id="mt">🎁 Leave a Gift for Lahlly</h3>
+      <form id="f" novalidate>
+        <label for="nm">Your name</label>
+        <input type="text" id="nm" maxlength="60" placeholder="e.g. Ama" autocomplete="name">
+        <fieldset><legend>Type of gift</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="gt" value="Cash gift" checked><span>💵 Cash gift</span></label>
+            <label class="chip"><input type="radio" name="gt" value="Physical gift"><span>🎁 Physical gift</span></label>
+            <label class="chip"><input type="radio" name="gt" value="Christmas message"><span>💌 Christmas message</span></label>
+            <label class="chip"><input type="radio" name="gt" value="Surprise"><span>✨ Surprise</span></label>
+          </div>
+        </fieldset>
+
+        <div class="pan" id="pc">
+          <label for="am">Amount (GH₵)</label>
+          <input type="text" id="am" inputmode="decimal" maxlength="12" placeholder="e.g. 50">
+          <div class="momo"><span>Send your cash gift by Mobile Money to:</span><b id="mn"></b><button type="button" id="mc">📋 Copy number</button><small>Send the money from your own MoMo app first, then submit this note. This form can’t take payments.</small></div>
+        </div>
+
+        <div class="pan" id="pp" hidden>
+          <label for="gd">What is the gift?</label>
+          <input type="text" id="gd" maxlength="100" placeholder="e.g. A perfume set">
+          <label for="gm">How will it reach Lahlly?</label>
+          <select id="gm"><option>I’ll hand it over in person</option><option>Courier or delivery</option><option>Lahlly and I will arrange it</option></select>
+          <label for="gw">When? (optional)</label>
+          <input type="text" id="gw" maxlength="60" placeholder="e.g. Christmas Day">
+          <p class="hint">Lahlly will confirm the delivery details with you on WhatsApp. Please don’t post home addresses here.</p>
+        </div>
+
+        <div class="pan" id="pm" hidden>
+          <label for="cs">Card style</label>
+          <select id="cs"><option value="0">✨ Classic gold</option><option value="1">❄️ Snowy night</option><option value="2">🍬 Candy red</option></select>
+          <div class="pv s0" id="pv"><span id="pt"></span><small id="pn"></small></div>
+        </div>
+
+        <div class="pan" id="ps" hidden>
+          <button type="button" class="sbx" id="sbx" aria-label="Wrap your surprise">🎁</button>
+          <p class="sbt" id="sbt">Tap the box to wrap your surprise</p>
+          <label for="sv">What should Lahlly know?</label>
+          <select id="sv"><option value="tell">Tell Lahlly what it is</option><option value="secret">Keep it a secret 🤫</option></select>
+        </div>
+
+        <label id="lm" for="ms">Message for Lahlly</label>
+        <textarea id="ms" maxlength="600" placeholder="Write something sweet…"></textarea>
+        <p class="err" id="er" role="alert"></p>
+        <button class="sub" id="sb" type="submit">Send my gift 🎄</button>
+      </form>
+    </div>
+    <div class="done" id="dv" hidden></div>
+  </div>
+</div>
+
+<script>
+// ---- Settings ----
+const CFG = {
+  whatsapp: "233203271239",   // international format, digits only
+  momo: "0203271239",
+  email: "",
+  shareUrl: ""                // leave empty: the page shares its own address
+};
+// ------------------
+const $ = id => document.getElementById(id);
+const rnd = i => { const v = Math.sin(i * 127.1 + 311.7) * 43758.5453; return v - Math.floor(v); };
+const mk = (tag, at, par) => { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const k in at) e.setAttribute(k, at[k]); par.appendChild(e); return e; };
+const toast = t => { const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 3200); };
+const burst = (x, y, em = "✨") => {
+  for (let i = 0; i < 10; i++) {
+    const s = document.createElement("i"); s.className = "sp"; s.textContent = i % 3 ? em : "⭐";
+    const a = Math.PI * 2 * i / 10 + Math.random() * .5, d = 40 + Math.random() * 55;
+    s.style.cssText = `left:${x}px;top:${y}px;--dx:${Math.cos(a) * d}px;--dy:${Math.sin(a) * d}px`;
+    document.body.appendChild(s); setTimeout(() => s.remove(), 900);
+  }
+};
+
+// ---- Tree: lights, ornaments, star ----
+const tiers = [[58, 146, 52], [108, 222, 78], [172, 300, 110]];
+const spot = (i, k) => { const [ay, by, hw] = tiers[i % 3], y = ay + 16 + rnd(i * 3 + 1) * (by - ay - 28), t = (y - ay) / (by - ay); return [150 + (rnd(i * 3 + 2) * 2 - 1) * hw * t * k, y]; };
+const lc = ["#ffd54a", "#ff4d5a", "#fff6d6", "#5ee0ff"];
+for (let i = 0; i < 48; i++) { const [x, y] = spot(i, .86); const c = mk("circle", { class: "l", cx: x, cy: y, r: 2.5, fill: lc[i % 4] }, $("lights")); c.style.animationDelay = (rnd(i) * 2).toFixed(2) + "s"; }
+for (let i = 100; i < 118; i++) { const [x, y] = spot(i, .74); mk("circle", { class: "o", cx: x, cy: y, r: (5.4 + rnd(i) * 1.8).toFixed(1), fill: `url(#o${i % 4})` }, $("orns")); }
+$("star").setAttribute("points", Array.from({ length: 10 }, (_, k) => { const r = k % 2 ? 8.5 : 21, a = (-90 + 36 * k) * Math.PI / 180; return (150 + r * Math.cos(a)).toFixed(1) + "," + (46 + r * Math.sin(a)).toFixed(1); }).join(" "));
+$("orns").addEventListener("click", e => { if (!e.target.classList.contains("o")) return; e.target.classList.add("pop"); setTimeout(() => e.target.classList.remove("pop"), 520); burst(e.clientX, e.clientY); });
+$("star").addEventListener("click", e => { $("tree").classList.toggle("fast"); burst(e.clientX, e.clientY, "🌟"); setTimeout(() => burst(e.clientX, e.clientY), 150); });
+document.querySelectorAll(".pres").forEach(p => p.addEventListener("click", openGift));
+
+// ---- Snow ----
+(() => {
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  const c = $("snow"), x = c.getContext("2d"); let W, H, f = [];
+  const size = () => { W = c.width = innerWidth; H = c.height = innerHeight; f = Array.from({ length: W < 600 ? 55 : 110 }, () => ({ x: Math.random() * W, y: Math.random() * H, r: 1 + Math.random() * 3, s: .4 + Math.random() * 1.1, p: Math.random() * 6 })); };
+  size(); addEventListener("resize", size);
+  (function tick(t) {
+    x.clearRect(0, 0, W, H); x.fillStyle = "rgba(255,255,255,.85)";
+    for (const s of f) { s.y += s.s; s.x += Math.sin(t / 1400 + s.p) * .5; if (s.y > H + 5) { s.y = -5; s.x = Math.random() * W; } x.globalAlpha = .4 + s.r / 5; x.beginPath(); x.arc(s.x, s.y, s.r, 0, 6.283); x.fill(); }
+    requestAnimationFrame(tick);
+  })(0);
+})();
+
+// ---- Gift popup ----
+const ov = $("ov");
+function openGift() { $("fv").hidden = false; $("dv").hidden = true; $("er").textContent = ""; ov.hidden = false; setTimeout(() => $("nm").focus(), 60); }
+const closeAll = () => { ov.hidden = true; };
+$("go").onclick = openGift; $("cl").onclick = closeAll;
+ov.addEventListener("click", e => { if (e.target === ov) closeAll(); });
+addEventListener("keydown", e => { if (e.key === "Escape") closeAll(); });
+const gt = () => document.querySelector("input[name=gt]:checked").value;
+const copy = async t => { try { await navigator.clipboard.writeText(t); toast("Copied ✓"); } catch (e) { toast("Couldn’t copy. Please select the text and copy it."); } };
+
+// each gift type has its own panel
+const pans = { "Cash gift": "pc", "Physical gift": "pp", "Christmas message": "pm", "Surprise": "ps" };
+const ph = { "Cash gift": "Write something sweet…", "Physical gift": "Add a note to go with your gift (optional)…", "Christmas message": "Write your Christmas message…", "Surprise": "Add a hint, or leave blank to keep it secret…" };
+const pv = () => { $("pt").textContent = $("ms").value.trim() || "Your message will appear here…"; $("pn").textContent = "— " + ($("nm").value.trim() || "Your name"); $("pv").className = "pv s" + $("cs").value; };
+function sync() { const t = gt(); for (const k in pans) $(pans[k]).hidden = k !== t; $("ms").placeholder = ph[t]; $("lm").textContent = t === "Christmas message" ? "Your Christmas message" : t === "Physical gift" ? "Note for Lahlly (optional)" : "Message for Lahlly"; pv(); }
+document.querySelectorAll("input[name=gt]").forEach(r => r.onchange = sync);
+["ms", "nm", "cs"].forEach(i => { $(i).addEventListener("input", pv); $(i).addEventListener("change", pv); });
+$("mn").textContent = CFG.momo; $("mc").onclick = () => copy(CFG.momo);
+$("sbx").onclick = e => { const b = $("sbx"), on = !b.classList.contains("on"); b.classList.toggle("on", on); b.textContent = on ? "🎀" : "🎁"; $("sbt").textContent = on ? "Wrapped! 🎀 Tap again to unwrap" : "Tap the box to wrap your surprise"; if (on) burst(e.clientX, e.clientY, "🎀"); };
+sync();
+
+$("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = $("nm").value.trim(), msg = $("ms").value.trim(), type = gt(), secret = type === "Surprise" && $("sv").value === "secret", gd = $("gd").value.trim();
+  if (!name) { $("er").textContent = "Please add your name."; return; }
+  if (type === "Physical gift" && !gd) { $("er").textContent = "Please tell Lahlly what the gift is."; return; }
+  if (!msg && !secret && type !== "Physical gift") { $("er").textContent = "Please write a message for Lahlly."; return; }
+  $("er").textContent = "";
+  const L = ["🎁 " + type + " for Lahlly", "From: " + name];
+  if (type === "Cash gift") { const am = $("am").value.trim(); if (am) L.push("Amount: GH₵" + am); }
+  if (type === "Physical gift") { L.push("Gift: " + gd, "Delivery: " + $("gm").value); const w = $("gw").value.trim(); if (w) L.push("When: " + w); }
+  if (type === "Christmas message") L.push("Card style: " + $("cs").selectedOptions[0].text);
+  if (type === "Surprise") L.push(secret ? "Surprise: kept secret 🤫" : "Surprise: details below");
+  const txt = L.join("\n") + (msg || secret ? "\n\n" + (msg || "🤫 A surprise is on its way!") : "");
+  const dv = $("dv"); dv.innerHTML = ""; $("fv").hidden = true; dv.hidden = false;
+  const add = (tag, t, cls) => { const n = document.createElement(tag); n.textContent = t; if (cls) n.className = cls; dv.appendChild(n); return n; };
+  add("p", "📬", "big"); add("h3", "One last step: send it on WhatsApp");
+  add("p", "Your gift note is ready, but it only reaches Lahlly once you tap Send on WhatsApp:");
+  const row = document.createElement("div"); row.className = "sr"; dv.appendChild(row);
+  const a = document.createElement("a"); a.textContent = "💬 Send on WhatsApp"; a.target = "_blank"; a.rel = "noopener"; a.href = "https://wa.me/" + CFG.whatsapp + "?text=" + encodeURIComponent(txt); row.appendChild(a);
+  if (CFG.email) { const m = document.createElement("a"); m.textContent = "✉️ Send by email"; m.href = "mailto:" + CFG.email + "?subject=" + encodeURIComponent("A Christmas gift for Lahlly 🎁") + "&body=" + encodeURIComponent(txt); row.appendChild(m); }
+  const b = document.createElement("button"); b.textContent = "📋 Copy message"; b.onclick = () => copy(txt); row.appendChild(b);
+  const again = add("button", "Leave another", "sub"); again.style.marginTop = "18px"; again.onclick = () => { $("ms").value = ""; $("gd").value = ""; pv(); openGift(); };
+  burst(innerWidth / 2, innerHeight / 2);
+});
+
+// ---- Sharing ----
+const url = () => CFG.shareUrl || location.href, msgT = "🎄 Merry Christmas! Come and leave a little gift for Lahlly 🎁";
+const links = [["💬 WhatsApp", () => "https://wa.me/?text=" + encodeURIComponent(msgT + " " + url())], ["📘 Facebook", () => "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url())], ["𝕏 Post", () => "https://twitter.com/intent/tweet?text=" + encodeURIComponent(msgT) + "&url=" + encodeURIComponent(url())], ["✈️ Telegram", () => "https://t.me/share/url?url=" + encodeURIComponent(url()) + "&text=" + encodeURIComponent(msgT)]];
+links.forEach(([t, h]) => { const a = document.createElement("a"); a.textContent = t; a.target = "_blank"; a.rel = "noopener"; a.addEventListener("click", () => a.href = h()); a.href = h(); $("sr").appendChild(a); });
+const nat = async (instaHint) => { if (navigator.share) { try { await navigator.share({ title: "Merry Christmas, Lahlly 🎄", text: msgT, url: url() }); return; } catch (e) { if (e.name === "AbortError") return; } } await copy(url()); if (instaHint) toast("Link copied. Paste it into your Instagram story, bio or DM 📸"); };
+[["📸 Instagram", () => nat(true)], ["🔗 Copy link", () => copy(url())], ["⤴️ More", () => nat(false)]].forEach(([t, fn]) => { const b = document.createElement("button"); b.textContent = t; b.onclick = fn; $("sr").appendChild(b); });
+</script>
+</body>
+</html>
